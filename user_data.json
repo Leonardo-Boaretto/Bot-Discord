@@ -1,0 +1,18 @@
+{
+    "759534138864042065": {
+        "apelido": "Deuz",
+        "description": "vambora porra",
+        "balance": 23002.13,
+        "status": "NAMORANDO",
+        "last_mined": "2025-08-30T02:44:20.157481",
+        "partner_id": 421412755661389834
+    },
+    "421412755661389834": {
+        "apelido": "deus",
+        "description": "virgem",
+        "balance": 10219.0,
+        "status": "NAMORANDO",
+        "partner_id": 759534138864042065,
+        "last_mined": null
+    }
+}

@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+
+# Logs
+*.log
+
+# Local development files
+*.local
+
+# Data files
+# Data files
+*.json
+!eventos.json
+!user_data.json
+
+# IDE specific files
+.vscode/
+.idea/
